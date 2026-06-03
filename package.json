@@ -1,0 +1,22 @@
+{
+  "name": "pixi-skia-pdf-ts",
+  "version": "1.0.0",
+  "description": "Pixi.js scene rendered through Skia CanvasKit with PDF backend adapter.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "canvaskit-wasm": "^0.41.1",
+    "pixi.js": "^8.18.1"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.3",
+    "vite": "^5.4.21"
+  }
+}
